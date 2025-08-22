@@ -1,0 +1,111 @@
+/* --- LAYOUT GENERAL --- */
+.contenedor {
+  width: 100%;
+  display: flex;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+  width: 200px; /* Un poco más estrecha */
+  height: 100vh;
+  background-color: #f7c5e2; /* Rosa pastel suave */
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Logo */
+.sidebar .logo img {
+  width: 170px;
+  margin: 5 auto 2.5em auto;
+  display: block;
+}
+
+/* Menú */
+.sidebar .menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar .menu ul li {
+  margin-bottom: 0.3em;
+}
+
+.sidebar .menu ul li .link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.45em 0.7em; /* Botón más pequeño */
+  font-size: 14px; /* Texto más compacto */
+  text-decoration: none;
+  color: #333;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(4px);
+  transition: all 0.25s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+
+.sidebar .menu ul li .link:hover {
+  background-color: #f089dd; /* Rosa más fuerte */
+  color: white;
+  transform: translateX(3px);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.sidebar .menu ul li.active .link {
+  background-color: #e060c1;
+  color: white;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+.contentModules {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #fafafa;
+}
+
+/* Navbar superior */
+.seccion1 {
+  width: 100%;
+  background-color: #e8b8f8; /* Lila pastel */
+  height: 3.2em;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 1em;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.seccion1 .infoUser {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.seccion1 .infoUser img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+
+/* Área de contenido */
+.seccion2 {
+  flex: 1;
+  background-color: white;
+  padding: 1em;
+}
+
+/* Card interna */
+.card {
+  background: white;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.05);
+  padding: 1em;
+}

@@ -1,0 +1,77 @@
+.containerLogin {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.login-form {
+    color: #080808;
+}
+
+.login-image {
+  background-image: url('https://media.licdn.com/dms/image/v2/C5622AQFxucppIkOtgw/feedshare-shrink_800/feedshare-shrink_800/0/1673473948623?e=2147483647&v=beta&t=KntNNb97XUNM7Nv3KazGoEfhPjcWrK_m5aU9f7MsUQM');
+
+  flex: 1;
+  background-size:cover;
+  background-position: center;
+}
+
+.login-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+}
+
+.login-form .form-control {
+  margin-bottom: 1rem;
+}
+
+.login-form button {
+  width: 100%;
+}
+
+.btn-acceder {
+  background-color: #542ab6; /* rosa Bootstrap, cambia a lo que prefieras */
+  color: white;
+  border: none;
+}
+
+.btn-acceder:hover {
+  background-color: #1b249b;
+}
+
+/*Boton INICIO*/
+.btn-link {
+  color: #1823c2;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  text-decoration: none;
+}
+
+.btn-link:hover {
+  color: #6f56dd;
+  text-decoration: underline;
+}
+
+.btn-link:focus,
+.btn-link:active,
+.btn-link:focus-visible,
+.btn-link:visited {
+  color: #3633d6 !important;
+  background-color: transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+
+.form-control:focus {
+  box-shadow: none !important;
+  outline: none !important;
+  border: 2px solid #4b33d6; /* rosa */
+}

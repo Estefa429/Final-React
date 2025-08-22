@@ -1,0 +1,50 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffe4e1; /* rosa claro */
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar__user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar__avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #f8c8d4; /* rosado más fuerte */
+}
+
+.navbar__user h3 {
+    margin: 0;
+    color: #5a4a42; /* marrón elegante */
+    font-weight: 500;
+}
+
+.navbar__logout {
+    background-color: #f8c8d4; /* rosado pastel */
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    color: #5a4a42;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background 0.3s;
+}
+
+.navbar__logout:hover {
+    background-color: #f4a3b4; /* rosado un poco más oscuro */
+}
+
+ion-icon {
+    font-size: 18px;
+}
