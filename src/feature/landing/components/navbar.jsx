@@ -6,7 +6,7 @@ export const Navbar = () => {
     <nav className="navbar navbar-expand-lg bg-light shadow-sm">
       <div className="container-fluid d-flex justify-content-between align-items-center">
         
-        {/* Logo */}
+        
         <Link to="/" className="navbar-brand fw-bold text-primary fs-4 d-flex align-items-center">
           <img
             src="https://uspto.report/TM/88607353/mark"
@@ -15,7 +15,7 @@ export const Navbar = () => {
           />
         </Link>
 
-        {/* Botones */}
+        
         <div className="d-flex gap-2">
   <Link to="/registerProvider" className="btn btn-outline-primary rounded-pill px-3 small-btn">
     Registrarse como Proveedor

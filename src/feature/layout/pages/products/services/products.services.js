@@ -1,16 +1,7 @@
-// src/feature/layout/pages/products/services/products.services.js
 
-/**
- * Servicio de Productos (sin API) usando localStorage.
- * Persisten aunque recargues la página.
- *
- * Estructura de cada producto:
- * { id: number, name: string, price: number, category: string, imageUrl: string }
- */
 
 const STORAGE_KEY = "products";
 
-/** Semilla inicial (solo se guarda si no hay nada en localStorage) */
 const initialSeed = [
   {
     id: 1,
@@ -100,7 +91,6 @@ function write(data) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
 }
 
-/* Inicializa con semilla si está vacío */
 function seedDefaults() {
   const current = read();
   if (!current || current.length === 0) {
@@ -108,7 +98,6 @@ function seedDefaults() {
   }
 }
 
-/* CRUD */
 function getAll() {
   return read();
 }

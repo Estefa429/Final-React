@@ -6,10 +6,10 @@ export const Navbar = () => {
   const navigate = useNavigate();
 
   const handleSalir = () => {
-    // Borrar token para cerrar sesión real
+   
     localStorage.removeItem("token");
 
-    // Redirigir al login (o a home si así lo quieres)
+    
     navigate("/login");
   };
 

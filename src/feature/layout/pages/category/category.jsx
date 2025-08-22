@@ -1,4 +1,3 @@
-// src/feature/layout/pages/category/category.jsx
 import React, { useEffect, useMemo, useState } from "react";
 import {
   seedCategoriesIfEmpty,
@@ -9,27 +8,23 @@ import {
 } from "./services/categories.services";
 
 export const Category = () => {
-  // Estado principal
   const [categories, setCategories] = useState([]);
   const [search, setSearch] = useState("");
   const [form, setForm] = useState({ name: "" });
   const [editingId, setEditingId] = useState(null);
   const [alert, setAlert] = useState({ show: false, type: "success", msg: "" });
 
-  // Cargar/sembrar al montar
   useEffect(() => {
     const data = seedCategoriesIfEmpty();
     setCategories(data);
   }, []);
 
-  // Filtro por nombre
   const filtered = useMemo(() => {
     const term = search.trim().toLowerCase();
     if (!term) return categories;
     return categories.filter((c) => c.name.toLowerCase().includes(term));
   }, [categories, search]);
 
-  // Helpers
   const showAlert = (type, msg) => {
     setAlert({ show: true, type, msg });
     setTimeout(() => setAlert((a) => ({ ...a, show: false })), 2500);
@@ -44,7 +39,6 @@ export const Category = () => {
     );
   };
 
-  // Handlers
   const handleSubmit = (e) => {
     e.preventDefault();
     const name = form.name?.trim();
@@ -108,7 +102,6 @@ export const Category = () => {
         </div>
       </div>
 
-      {/* Alertas */}
       {alert.show && (
         <div className={`alert alert-${alert.type}`} role="alert">
           {alert.msg}
@@ -116,7 +109,6 @@ export const Category = () => {
       )}
 
       <div className="row g-4">
-        {/* Formulario */}
         <div className="col-12 col-lg-4">
           <div className="card shadow-sm">
             <div className="card-header">
@@ -154,7 +146,6 @@ export const Category = () => {
           </div>
         </div>
 
-        {/* Tabla */}
         <div className="col-12 col-lg-8">
           <div className="card shadow-sm">
             <div className="card-header d-flex justify-content-between align-items-center">

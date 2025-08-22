@@ -8,7 +8,6 @@
   margin-bottom: 20px;
 }
 
-/* --- Buscador --- */
 .search-row {
   margin-bottom: 10px;
 }
@@ -21,7 +20,6 @@
   max-width: 300px;
 }
 
-/* --- Formulario --- */
 .create-row {
   display: flex;
   gap: 10px;
@@ -51,7 +49,6 @@
   background-color: #0056b3;
 }
 
-/* --- Tabla --- */
 .table-wrap {
   overflow-x: auto;
 }
@@ -81,7 +78,6 @@
   padding: 15px;
 }
 
-/* --- Acciones --- */
 .col-actions {
   width: 180px;
 }

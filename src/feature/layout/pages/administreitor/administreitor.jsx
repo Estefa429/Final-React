@@ -20,12 +20,10 @@ export const Administreitor = () => {
     role: "",
   });
 
-  // Manejar cambios del formulario
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  // Crear o actualizar
   const handleSubmit = (e) => {
     e.preventDefault();
 
@@ -35,24 +33,20 @@ export const Administreitor = () => {
     }
 
     if (form.id) {
-      // Actualizar
       setUsuarios(
         usuarios.map((u) => (u.id === form.id ? { ...form } : u))
       );
     } else {
-      // Crear
       setUsuarios([...usuarios, { ...form, id: Date.now() }]);
     }
 
     setForm({ id: null, name: "", email: "", phone: "", role: "" });
   };
 
-  // Editar
   const handleEdit = (usuario) => {
     setForm(usuario);
   };
 
-  // Eliminar
   const handleDelete = (id) => {
     setUsuarios(usuarios.filter((u) => u.id !== id));
   };
@@ -61,7 +55,6 @@ export const Administreitor = () => {
     <div className="container mt-4">
       <h1>Administrador</h1>
 
-      {/* Formulario */}
       <form className="row g-3 mt-3" onSubmit={handleSubmit}>
         <div className="col-md-3">
           <input
@@ -110,7 +103,6 @@ export const Administreitor = () => {
         </div>
       </form>
 
-      {/* Tabla */}
       <table className="table table-striped mt-4">
         <thead>
           <tr>

@@ -9,7 +9,7 @@ export const Products = () => {
   const loadProducts = () => setProducts(productsService.getAll());
 
   useEffect(() => {
-    loadProducts(); // lee desde localStorage (persistente)
+    loadProducts(); 
   }, []);
 
   const handleChange = (e) => {

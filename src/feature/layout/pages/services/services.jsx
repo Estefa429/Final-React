@@ -21,13 +21,11 @@ export const Services = () => {
     const filtrados = q ? searchServices({ q }) : getAllServices();
     const { items, totalPages } = paginateServices(filtrados, page, pageSize);
     setLista(items);
-    // Guarda totalPages si quieres dibujar paginación
-    // setTotalPages(totalPages);
+  
   };
 
   useEffect(() => {
     cargar();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, page]);
 
   const onSubmit = (e) => {

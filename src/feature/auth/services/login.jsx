@@ -15,7 +15,6 @@ export const Login = () => {
     setError("");
     setLoading(true);
 
-    // --- OPCIÓN 1: Login temporal sin API ---
     const fakeEmail = "estefa@gmail.com";
     const fakePassword = "123456";
 
@@ -34,7 +33,6 @@ export const Login = () => {
       const response = await AuthLogin(userName, password);
       console.log("Respuesta del servidor:", response);
 
-      // Soporta distintas formas de respuesta (axios o helpers que devuelven data)
       const token = response?.data?.token ?? response?.token ?? response?.data?.accessToken ?? null;
       const role = response?.data?.user?.role ?? response?.user?.role ?? "admin";
 

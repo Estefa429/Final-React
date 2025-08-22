@@ -1,4 +1,3 @@
-// src/feature/layout/pages/clients/Clients.jsx
 import React, { useEffect, useState } from "react";
 import {
   getClients,

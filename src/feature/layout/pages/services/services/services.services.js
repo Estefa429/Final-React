@@ -1,10 +1,7 @@
-// src/feature/layout/pages/services/services.services.js
 
-// Clave en localStorage para este módulo
 const LS_KEY = "app_services_v1";
 const LS_KEY_NEXT_ID = "app_services_v1_nextId";
 
-/* ------------------------- utilidades internas ------------------------- */
 function read() {
   try {
     const raw = localStorage.getItem(LS_KEY);
@@ -28,7 +25,6 @@ function setNextId(n) {
   localStorage.setItem(LS_KEY_NEXT_ID, String(n));
 }
 
-/* --------------------------- datos de ejemplo -------------------------- */
 export function seedServicesIfEmpty() {
   const current = read();
   if (current.length > 0) return;
@@ -58,7 +54,6 @@ export function seedServicesIfEmpty() {
   setNextId(4);
 }
 
-/* --------------------------------- CRUD -------------------------------- */
 export function getAllServices() {
   seedServicesIfEmpty();
   return read();
@@ -70,7 +65,6 @@ export function getServiceById(id) {
 }
 
 export function createService({ name, description, price }) {
-  // Validaciones básicas
   if (!name || !name.trim()) {
     throw new Error("El nombre del servicio es obligatorio.");
   }
@@ -106,7 +100,6 @@ export function updateService(id, changes = {}) {
 
   const current = list[idx];
 
-  // Si cambia el nombre, validar duplicado
   if (
     changes.name &&
     changes.name.trim().toLowerCase() !== current.name.trim().toLowerCase()
@@ -119,7 +112,6 @@ export function updateService(id, changes = {}) {
     if (duplicated) throw new Error("Ya existe otro servicio con ese nombre.");
   }
 
-  // Validar precio si viene
   if (changes.price !== undefined) {
     const parsed = Number(changes.price);
     if (Number.isNaN(parsed) || parsed < 0) {
@@ -152,7 +144,6 @@ export function deleteService(id) {
   return true;
 }
 
-/* -------------------- helpers de búsqueda y paginación ------------------- */
 export function searchServices({ q = "", minPrice = null, maxPrice = null } = {}) {
   const list = getAllServices();
   const query = String(q || "").trim().toLowerCase();
@@ -187,7 +178,6 @@ export function paginateServices(list, page = 1, pageSize = 5) {
   };
 }
 
-/* --------------------------- util dev (opcional) -------------------------- */
 export function clearAllServices() {
   localStorage.removeItem(LS_KEY);
   localStorage.removeItem(LS_KEY_NEXT_ID);

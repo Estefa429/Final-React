@@ -1,8 +1,7 @@
 
-/* ESTILOS DEL LAYOUT */
 
 .logo-img {
-  height: 50px; /* tamaño controlado */
+  height: 50px;
   width: auto;
   object-fit: contain;
 }

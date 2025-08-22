@@ -1,12 +1,9 @@
-// src/services/categories.services.js
 
 const STORAGE_KEY = "categories";
 
-// ---- Utilidades internas ----
 const save = (list) => localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
 const load = () => JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
 
-// Semilla inicial si está vacío (coincide con las de tu landing)
 export const seedCategoriesIfEmpty = () => {
   const current = load();
   if (current.length === 0) {
@@ -22,7 +19,6 @@ export const seedCategoriesIfEmpty = () => {
   return current;
 };
 
-// ---- CRUD público ----
 export const getCategories = () => load();
 
 export const getCategoryById = (id) => load().find((c) => c.id === id) || null;

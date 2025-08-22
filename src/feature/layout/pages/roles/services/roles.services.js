@@ -1,4 +1,3 @@
-// src/feature/layout/pages/roles/services/roles.services.js
 import axios from "axios";
 
 const API_BASE_URL = "https://68a6785e639c6a54e99ed2aa.mockapi.io";
@@ -11,7 +10,7 @@ const api = axios.create({
 
 export const getRoles = async () => {
   const res = await api.get(`/${RESOURCE}`);
-  return res.data; // 👈 devolver directamente los datos
+  return res.data; 
 };
 
 export const createRole = async (role) => {

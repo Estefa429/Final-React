@@ -2,7 +2,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #ffe4e1; /* rosa claro */
+    background-color: #ffe4e1; 
     padding: 10px 20px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     font-family: 'Poppins', sans-serif;
@@ -18,17 +18,17 @@
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    border: 2px solid #f8c8d4; /* rosado más fuerte */
+    border: 2px solid #f8c8d4; 
 }
 
 .navbar__user h3 {
     margin: 0;
-    color: #5a4a42; /* marrón elegante */
+    color: #5a4a42; 
     font-weight: 500;
 }
 
 .navbar__logout {
-    background-color: #f8c8d4; /* rosado pastel */
+    background-color: #f8c8d4; 
     border: none;
     padding: 8px 15px;
     border-radius: 20px;
@@ -42,7 +42,7 @@
 }
 
 .navbar__logout:hover {
-    background-color: #f4a3b4; /* rosado un poco más oscuro */
+    background-color: #f4a3b4; 
 }
 
 ion-icon {

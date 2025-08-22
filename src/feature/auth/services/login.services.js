@@ -12,7 +12,6 @@ export const AuthLogin = async (user, password) => {
 
 
 const handleLogin = () => {
-  // Cuando tengas API, aquí harás fetch y obtendrás el token
   const fakeToken = "123456";
   localStorage.setItem("token", fakeToken);
 

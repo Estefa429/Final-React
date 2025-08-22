@@ -26,7 +26,7 @@ export const RegisterProvider = () => {
     e.preventDefault();
     try {
       await createProvider(formData);
-      alert("✅ Proveedor registrado con éxito");
+      alert(" Proveedor registrado con éxito");
       navigate("/");
     } catch (error) {
       console.error("Error al registrar proveedor:", error);

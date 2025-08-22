@@ -11,7 +11,7 @@ export const Sidebar = () => {
             <div className="menu" >
                 <ul>
                     <li className="nav-item mt-5"><Link to="/app/home" className='link'>Inicio</Link></li>
-                    {/* <li><Link to="/app/catalog" className='link'>Catalogo</Link></li> */}
+                   
                     <li><Link to="/app/category" className='link'>Categorías</Link></li>
                     <li><Link to="/app/products" className='link'>Productos</Link></li>
                     <li><Link to="/app/services" className='link'>Servicios</Link></li>

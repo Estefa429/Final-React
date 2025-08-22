@@ -26,7 +26,7 @@ export const RegisterClient = () => {
     try {
       await createClient(formData);
       alert("✅ Cliente registrado con éxito");
-      navigate("/"); // después del registro vuelve al inicio
+      navigate("/"); o
     } catch (error) {
       console.error("Error al registrar cliente:", error);
     }
